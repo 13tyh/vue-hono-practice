@@ -1,0 +1,27 @@
+// このファイルには、DBのテーブル定義を書きます。
+// 実務でPrismaを使っているなら、まずここに慣れるのが大事です。
+
+// generator client を書きます。
+// provider は "prisma-client-js" にします。
+
+// datasource db を書きます。
+// provider は "sqlite" にします。
+// url は env("DATABASE_URL") にします。
+
+// Category model を作ります。
+// id は Int @id @default(autoincrement())
+// name は String
+// color は String
+// memos は Memo[] にします。
+// createdAt は DateTime @default(now())
+// updatedAt は DateTime @updatedAt
+
+// Memo model を作ります。
+// id は Int @id @default(autoincrement())
+// title は String
+// body は String
+// done は Boolean @default(false)
+// categoryId は Int
+// category は Category @relation(fields: [categoryId], references: [id])
+// createdAt は DateTime @default(now())
+// updatedAt は DateTime @updatedAt
